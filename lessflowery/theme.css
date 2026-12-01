@@ -2304,6 +2304,104 @@ body {
     color: var(--color-accent);
 }
 
+/* Full-width hero image (hero: { image, imagelayout: full, overlay: dark|light|none }).
+   Core adds .image-full (+ .overlay-dark / .overlay-light) next to .has-image.
+   Text is centred over an image that covers the whole hero; selectors carry
+   three classes so they beat the .has-image side-by-side layout above. */
+
+.page-hero.has-image.image-full {
+    max-width: 100%;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .page-hero.has-image.image-full {
+        display: block;
+    }
+}
+
+.page-hero.image-full .page-hero-content-container {
+    position: relative;
+    z-index: 1;
+}
+
+@media (min-width: 1024px) {
+    .page-hero.image-full .page-hero-content-container {
+        grid-column: auto;
+    }
+}
+
+.page-hero.image-full .page-hero-content {
+    max-width: var(--width-hero-no-img);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-hero.image-full .page-hero-image-container {
+    position: absolute;
+    inset: 0;
+    margin-right: 0;
+    padding: 0;
+    display: block;
+}
+
+@media (min-width: 1024px) {
+    .page-hero.image-full .page-hero-image-container {
+        grid-column: auto;
+        padding: 0;
+    }
+}
+
+.page-hero.image-full .page-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    border-radius: 0;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.page-hero.image-full .page-hero-ctas-container {
+    justify-content: center;
+}
+
+/* Overlay scrims sit on a photo, so colours are fixed (not theme tokens) and
+   hold in light and dark mode. */
+.page-hero.image-full.overlay-dark .page-hero-image-container::after,
+.page-hero.image-full.overlay-light .page-hero-image-container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.page-hero.image-full.overlay-dark .page-hero-image-container::after {
+    background-color: rgb(0 0 0 / 0.55);
+}
+
+.page-hero.image-full.overlay-light .page-hero-image-container::after {
+    background-color: rgb(255 252 245 / 0.8);
+}
+
+.page-hero.image-full.overlay-dark .page-hero-title,
+.page-hero.image-full.overlay-dark .page-hero-description,
+.page-hero.image-full.overlay-dark .page-hero-cta:not(:first-of-type) {
+    color: #fff;
+}
+
+.page-hero.image-full.overlay-light .page-hero-title,
+.page-hero.image-full.overlay-light .page-hero-description,
+.page-hero.image-full.overlay-light .page-hero-cta:not(:first-of-type) {
+    color: #1c1917;
+}
+
+.page-hero.image-full.overlay-dark .page-hero-cta:not(:first-of-type):hover,
+.page-hero.image-full.overlay-light .page-hero-cta:not(:first-of-type):hover {
+    opacity: 0.8;
+}
+
 /* =======================
     LIST COMPONENT (POSTS)
 ========================== */
