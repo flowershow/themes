@@ -4,9 +4,15 @@
 
 :root {
     /* Default theme variable overrides */
-    --color-background: #f9f2e2;
-    --color-primary: #363607;
+    --color-l-background: #f9f2e2;
+    --color-l-foreground: #363607;
     --font-heading: 'Cormorant Infant';
+
+    /* The navbar is the same green in light and dark mode, so the button on it
+       keeps the light palette in both. */
+    --color-cta-bg: var(--color-l-foreground);
+    --color-cta-bg-hover: oklch(from var(--color-l-foreground) calc(l + 0.1) c h);
+    --color-cta-text: var(--color-l-background);
     
     /* Custom variables */
     --f-decorative: 'Cinzel Decorative';
@@ -18,8 +24,24 @@
     background-color: var(--c-deep-green);
 }
 
+/* Search, theme switch and menu panels sit on the page background: let them
+   inherit the body text color rather than core's paler steps. */
 .site-navbar * {
-    color: var(--color-primary-subtle);
+    color: inherit;
+}
+
+/* Items directly on the green bar (same color in both modes). */
+.site-navbar-site-name,
+.site-navbar-link,
+.site-navbar-social-link,
+.site-navbar-mobile-nav-button,
+.site-navbar-mobile-nav-button:hover {
+    color: var(--color-l-foreground);
+}
+
+.site-navbar-cta-button,
+.mobile-nav-cta-button {
+    color: var(--color-cta-text);
 }
 
 .site-navbar-link, .mobile-nav-link, .mobile-nav-social-link {

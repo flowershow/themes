@@ -198,7 +198,7 @@ structural_findings:
   # here so they don't get lost, filed as GitHub issues once triaged.
   - id: leaf-token-drift
     summary: "themes/leaf/theme.css references --color-primary / --color-primary-subtle, which don't exist in the public-site token API (dashboard-only tokens). Silently broken on live sites."
-    status: filed
+    status: completed
     issue: flowershow/flowershow#1340
   - id: navbar-height-token-unused
     summary: ".site-navbar-inner hardcodes height:4rem and never reads --navbar-height, despite the token being documented as controlling it."
