@@ -126,6 +126,12 @@ else
   bad "published landing fixtures violate ownership/content contracts"
 fi
 
+if python3 "$REPO_ROOT/scripts/verify-theme-tokens.py"; then
+  pass "themes only use custom properties the public site defines"
+else
+  bad "a theme uses custom properties the public site does not define"
+fi
+
 echo ""
 
 # --- discover theme dirs from the ledger -----------------------------------

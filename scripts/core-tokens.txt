@@ -1,0 +1,126 @@
+# Custom properties of the public-site stylesheet. Generated: see
+# scripts/verify-theme-tokens.py --update. "optional" tokens are read by
+# core but have no default, so a theme may set them but not rely on them.
+--_list-ratio
+--_list-sep
+--_list-thumb
+--_list-title-font
+--_mag-gutter
+--_mag-rest
+--_mag-rule
+--_people-gap
+--color-accent
+--color-accent-darker
+--color-accent-lighter
+--color-background
+--color-code-bg
+--color-code-bg-dark
+--color-d-accent
+--color-d-background
+--color-d-foreground
+--color-danger
+--color-foreground
+--color-foreground-100
+--color-foreground-200
+--color-foreground-300
+--color-foreground-400
+--color-foreground-50
+--color-foreground-500
+--color-foreground-600
+--color-foreground-700
+--color-foreground-800
+--color-foreground-900
+--color-l-accent
+--color-l-background
+--color-l-foreground
+--color-tag-pill-bg
+--color-tag-pill-bg-hover
+--color-tag-pill-text
+--color-tag-pill-text-hover
+--color-warning
+--font-body
+--font-heading
+--font-size-2xl
+--font-size-3xl
+--font-size-4xl
+--font-size-5xl
+--font-size-6xl
+--font-size-base
+--font-size-lg
+--font-size-sm
+--font-size-xl
+--font-size-xs
+--font-size-xxs
+--font-weight-black
+--font-weight-bold
+--font-weight-extrabold
+--font-weight-extralight
+--font-weight-light
+--font-weight-medium
+--font-weight-normal
+--font-weight-semibold
+--font-weight-thin
+--line-height-loose
+--line-height-none
+--line-height-normal
+--line-height-relaxed
+--line-height-snug
+--line-height-tight
+--list-thumb-order
+--navbar-height
+--radius
+--radius-lg
+--radius-md
+--radius-xl
+--radius-xs
+--subnav-height
+--changelog-columns optional
+--changelog-entry-spacing optional
+--changelog-gap optional
+--changelog-marker-color optional
+--changelog-marker-radius optional
+--changelog-marker-size optional
+--changelog-max-width optional
+--changelog-meta-direction optional
+--changelog-meta-position optional
+--changelog-meta-spacing optional
+--changelog-rule-color optional
+--changelog-sticky-top optional
+--changelog-title-size optional
+--color-cta-bg optional
+--color-cta-bg-hover optional
+--color-cta-text optional
+--list-avatar-shape optional
+--list-card-bg optional
+--list-card-border optional
+--list-card-hover-bg optional
+--list-card-min optional
+--list-card-radius optional
+--list-compact-meta-width optional
+--list-eyebrow-color optional
+--list-gap optional
+--list-group-color optional
+--list-max-width optional
+--list-media-dim optional
+--list-media-placeholder optional
+--list-media-ratio optional
+--list-meta-color optional
+--list-meta-transform optional
+--list-monogram-color optional
+--list-rest-max-width optional
+--list-rule-color optional
+--list-thumb-width optional
+--list-title-font optional
+--next-font-body optional
+--next-font-heading optional
+--post-avatar-size optional
+--post-body-size optional
+--post-eyebrow-color optional
+--post-hero-max-height optional
+--post-hero-radius optional
+--post-max-width optional
+--post-meta-color optional
+--post-rule-color optional
+--post-wide-max-width optional
+--radius-sm optional
+--width-sidebar optional
